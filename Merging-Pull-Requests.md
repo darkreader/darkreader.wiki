@@ -8,5 +8,7 @@ Fixes for example.org (#101)
 - Fixes something there.
 - Fixed #100.
 ```
-4. If there are source code changes, use `npm run code-style` to see or fix code style issues before merging PR.
-5. Don't commit directly to `master`.
+If the PR is related to dark sites list, name the merge commit like `example.org is dark (#102)`.
+4. A single PR should fix one bug, add one feature, or fix problems for one website.
+5. If there are source code changes, use `npm run code-style` to see or fix code style issues before merging PR.
+6. Don't commit directly to `master`.
